@@ -1,0 +1,2480 @@
+{
+  "namespace": "Chargebee",
+  "records": [
+    "AddUsagesReminderEvent",
+    "AlertStatusChangedEvent",
+    "AttachedItemCreatedEvent",
+    "AttachedItemDeletedEvent",
+    "AttachedItemUpdatedEvent",
+    "AuthorizationSucceededEvent",
+    "AuthorizationVoidedEvent",
+    "BusinessEntityCreatedEvent",
+    "BusinessEntityDeletedEvent",
+    "BusinessEntityUpdatedEvent",
+    "BusinessRuleActivatedEvent",
+    "BusinessRuleCreatedEvent",
+    "BusinessRuleDeactivatedEvent",
+    "BusinessRuleDeletedEvent",
+    "BusinessRuleReleasedEvent",
+    "BusinessRuleUpdatedEvent",
+    "BusinessRulesetActivatedEvent",
+    "BusinessRulesetCreatedEvent",
+    "BusinessRulesetDeactivatedEvent",
+    "BusinessRulesetDeletedEvent",
+    "BusinessRulesetUpdatedEvent",
+    "CardAddedEvent",
+    "CardDeletedEvent",
+    "CardExpiredEvent",
+    "CardExpiryReminderEvent",
+    "CardUpdatedEvent",
+    "ChargebackInitiatedEvent",
+    "ChargebackLostEvent",
+    "ChargebackWonEvent",
+    "CollectionsDisputeCreatedEvent",
+    "CollectionsDisputeResolvedEvent",
+    "CollectionsDisputeUpdatedEvent",
+    "CollectionsDisputeWithdrawnEvent",
+    "CollectionsPaymentPromiseBrokenEvent",
+    "CollectionsPaymentPromiseCancelledEvent",
+    "CollectionsPaymentPromiseCreatedEvent",
+    "CollectionsPaymentPromiseFulfilledEvent",
+    "CollectionsPaymentPromiseUpdatedEvent",
+    "CollectionsReminderSequenceCompletedEvent",
+    "CollectionsReminderSequenceCreatedEvent",
+    "CollectionsReminderSequencePausedEvent",
+    "CollectionsReminderSequenceResumedEvent",
+    "ContractTermCancelledEvent",
+    "ContractTermCompletedEvent",
+    "ContractTermCreatedEvent",
+    "ContractTermRenewedEvent",
+    "ContractTermTerminatedEvent",
+    "CouponCodesAddedEvent",
+    "CouponCodesDeletedEvent",
+    "CouponCodesUpdatedEvent",
+    "CouponCreatedEvent",
+    "CouponDeletedEvent",
+    "CouponSetCreatedEvent",
+    "CouponSetDeletedEvent",
+    "CouponSetUpdatedEvent",
+    "CouponUpdatedEvent",
+    "CreditNoteCreatedEvent",
+    "CreditNoteCreatedWithBackdatingEvent",
+    "CreditNoteDeletedEvent",
+    "CreditNoteUpdatedEvent",
+    "CustomerBusinessEntityChangedEvent",
+    "CustomerChangedEvent",
+    "CustomerCreatedEvent",
+    "CustomerDeletedEvent",
+    "CustomerEntitlementsUpdatedEvent",
+    "CustomerMovedInEvent",
+    "CustomerMovedOutEvent",
+    "DifferentialPriceCreatedEvent",
+    "DifferentialPriceDeletedEvent",
+    "DifferentialPriceUpdatedEvent",
+    "DunningUpdatedEvent",
+    "EinvoiceCreatedEvent",
+    "EinvoiceUpdatedEvent",
+    "EmailMessageReceivedEvent",
+    "EntitlementOverridesAutoRemovedEvent",
+    "EntitlementOverridesRemovedEvent",
+    "EntitlementOverridesUpdatedEvent",
+    "FeatureActivatedEvent",
+    "FeatureArchivedEvent",
+    "FeatureCreatedEvent",
+    "FeatureDeletedEvent",
+    "FeatureReactivatedEvent",
+    "FeatureUpdatedEvent",
+    "GiftCancelledEvent",
+    "GiftClaimedEvent",
+    "GiftExpiredEvent",
+    "GiftScheduledEvent",
+    "GiftUnclaimedEvent",
+    "GiftUpdatedEvent",
+    "GrantBlocksCreatedEvent",
+    "GrantBlocksUpdatedEvent",
+    "HierarchyCreatedEvent",
+    "HierarchyDeletedEvent",
+    "InvoiceDeletedEvent",
+    "InvoiceGeneratedEvent",
+    "InvoiceGeneratedWithBackdatingEvent",
+    "InvoiceUpdatedEvent",
+    "ItemCreatedEvent",
+    "ItemDeletedEvent",
+    "ItemEntitlementsRemovedEvent",
+    "ItemEntitlementsUpdatedEvent",
+    "ItemFamilyCreatedEvent",
+    "ItemFamilyDeletedEvent",
+    "ItemFamilyUpdatedEvent",
+    "ItemPriceCreatedEvent",
+    "ItemPriceDeletedEvent",
+    "ItemPriceEntitlementsRemovedEvent",
+    "ItemPriceEntitlementsUpdatedEvent",
+    "ItemPriceUpdatedEvent",
+    "ItemUpdatedEvent",
+    "LedgerAccountBalanceUpdatedEvent",
+    "LedgerUpdatedEvent",
+    "MrrUpdatedEvent",
+    "NetdPaymentDueReminderEvent",
+    "OmnichannelOneTimeOrderCreatedEvent",
+    "OmnichannelOneTimeOrderItemCancelledEvent",
+    "OmnichannelSubscriptionCreatedEvent",
+    "OmnichannelSubscriptionImportedEvent",
+    "OmnichannelSubscriptionItemCancellationScheduledEvent",
+    "OmnichannelSubscriptionItemCancelledEvent",
+    "OmnichannelSubscriptionItemChangeScheduledEvent",
+    "OmnichannelSubscriptionItemChangedEvent",
+    "OmnichannelSubscriptionItemDowngradeScheduledEvent",
+    "OmnichannelSubscriptionItemDowngradedEvent",
+    "OmnichannelSubscriptionItemDunningExpiredEvent",
+    "OmnichannelSubscriptionItemDunningStartedEvent",
+    "OmnichannelSubscriptionItemExpiredEvent",
+    "OmnichannelSubscriptionItemGracePeriodExpiredEvent",
+    "OmnichannelSubscriptionItemGracePeriodStartedEvent",
+    "OmnichannelSubscriptionItemMrrUpdatedEvent",
+    "OmnichannelSubscriptionItemPauseScheduledEvent",
+    "OmnichannelSubscriptionItemPausedEvent",
+    "OmnichannelSubscriptionItemReactivatedEvent",
+    "OmnichannelSubscriptionItemRecoveredEvent",
+    "OmnichannelSubscriptionItemRenewedEvent",
+    "OmnichannelSubscriptionItemResubscribedEvent",
+    "OmnichannelSubscriptionItemResumedEvent",
+    "OmnichannelSubscriptionItemScheduledCancellationRemovedEvent",
+    "OmnichannelSubscriptionItemScheduledChangeRemovedEvent",
+    "OmnichannelSubscriptionItemScheduledDowngradeRemovedEvent",
+    "OmnichannelSubscriptionItemUpdatedEvent",
+    "OmnichannelSubscriptionItemUpgradedEvent",
+    "OmnichannelSubscriptionMovedInEvent",
+    "OmnichannelTransactionCreatedEvent",
+    "OrderCancelledEvent",
+    "OrderCreatedEvent",
+    "OrderDeletedEvent",
+    "OrderDeliveredEvent",
+    "OrderReadyToProcessEvent",
+    "OrderReadyToShipEvent",
+    "OrderResentEvent",
+    "OrderReturnedEvent",
+    "OrderUpdatedEvent",
+    "OrganizationDetailsCreatedEvent",
+    "OrganizationDetailsUpdatedEvent",
+    "PaymentDueReminderEvent",
+    "PaymentFailedEvent",
+    "PaymentInitiatedEvent",
+    "PaymentIntentCreatedEvent",
+    "PaymentIntentUpdatedEvent",
+    "PaymentRefundedEvent",
+    "PaymentScheduleSchemeCreatedEvent",
+    "PaymentScheduleSchemeDeletedEvent",
+    "PaymentSchedulesCancelledEvent",
+    "PaymentSchedulesCreatedEvent",
+    "PaymentSchedulesUpdatedEvent",
+    "PaymentSourceAddedEvent",
+    "PaymentSourceBusinessEntityChangedEvent",
+    "PaymentSourceDeletedEvent",
+    "PaymentSourceExpiredEvent",
+    "PaymentSourceExpiringEvent",
+    "PaymentSourceLocallyDeletedEvent",
+    "PaymentSourceUpdatedEvent",
+    "PaymentSucceededEvent",
+    "PendingInvoiceCreatedEvent",
+    "PendingInvoiceUpdatedEvent",
+    "PriceRampCreatedEvent",
+    "PriceRampDeletedEvent",
+    "PriceRampUpdatedEvent",
+    "PriceVariantCreatedEvent",
+    "PriceVariantDeletedEvent",
+    "PriceVariantUpdatedEvent",
+    "PrivateNoteAddedEvent",
+    "ProductCreatedEvent",
+    "ProductDeletedEvent",
+    "ProductUpdatedEvent",
+    "PromotionalCreditsAddedEvent",
+    "PromotionalCreditsDeductedEvent",
+    "PurchaseCreatedEvent",
+    "QuoteCreatedEvent",
+    "QuoteDeletedEvent",
+    "QuoteSignatureCancelledEvent",
+    "QuoteSignatureCreatedEvent",
+    "QuoteSignatureDeclinedEvent",
+    "QuoteSignatureSignedEvent",
+    "QuoteSignatureUpdatedEvent",
+    "QuoteUpdatedEvent",
+    "RecordPurchaseFailedEvent",
+    "RefundFailedEvent",
+    "RefundInitiatedEvent",
+    "RetrySegmentAssignedEvent",
+    "RuleCreatedEvent",
+    "RuleDeletedEvent",
+    "RuleUpdatedEvent",
+    "SalesOrderCreatedEvent",
+    "SalesOrderUpdatedEvent",
+    "SubscriptionActivatedEvent",
+    "SubscriptionActivatedWithBackdatingEvent",
+    "SubscriptionAdvanceInvoiceScheduleAddedEvent",
+    "SubscriptionAdvanceInvoiceScheduleRemovedEvent",
+    "SubscriptionAdvanceInvoiceScheduleUpdatedEvent",
+    "SubscriptionBusinessEntityChangedEvent",
+    "SubscriptionCanceledWithBackdatingEvent",
+    "SubscriptionCancellationReminderEvent",
+    "SubscriptionCancellationScheduledEvent",
+    "SubscriptionCancelledEvent",
+    "SubscriptionChangedEvent",
+    "SubscriptionChangedWithBackdatingEvent",
+    "SubscriptionChangesScheduledEvent",
+    "SubscriptionCreatedEvent",
+    "SubscriptionCreatedWithBackdatingEvent",
+    "SubscriptionDeletedEvent",
+    "SubscriptionEntitlementsCreatedEvent",
+    "SubscriptionEntitlementsUpdatedEvent",
+    "SubscriptionItemsRenewedEvent",
+    "SubscriptionMovedInEvent",
+    "SubscriptionMovedOutEvent",
+    "SubscriptionMovementFailedEvent",
+    "SubscriptionPauseScheduledEvent",
+    "SubscriptionPausedEvent",
+    "SubscriptionRampAppliedEvent",
+    "SubscriptionRampCreatedEvent",
+    "SubscriptionRampDeletedEvent",
+    "SubscriptionRampDraftedEvent",
+    "SubscriptionRampUpdatedEvent",
+    "SubscriptionReactivatedEvent",
+    "SubscriptionReactivatedWithBackdatingEvent",
+    "SubscriptionRenewalReminderEvent",
+    "SubscriptionRenewedEvent",
+    "SubscriptionResumedEvent",
+    "SubscriptionResumptionScheduledEvent",
+    "SubscriptionScheduledCancellationRemovedEvent",
+    "SubscriptionScheduledChangesRemovedEvent",
+    "SubscriptionScheduledPauseRemovedEvent",
+    "SubscriptionScheduledResumptionRemovedEvent",
+    "SubscriptionShippingAddressUpdatedEvent",
+    "SubscriptionStartedEvent",
+    "SubscriptionTrialEndReminderEvent",
+    "SubscriptionTrialExtendedEvent",
+    "TaxWithheldDeletedEvent",
+    "TaxWithheldRecordedEvent",
+    "TaxWithheldRefundedEvent",
+    "TokenConsumedEvent",
+    "TokenCreatedEvent",
+    "TokenExpiredEvent",
+    "TransactionCreatedEvent",
+    "TransactionDeletedEvent",
+    "TransactionUpdatedEvent",
+    "UnbilledChargesCreatedEvent",
+    "UnbilledChargesDeletedEvent",
+    "UnbilledChargesInvoicedEvent",
+    "UnbilledChargesVoidedEvent",
+    "UsageFileIngestedEvent",
+    "VariantCreatedEvent",
+    "VariantDeletedEvent",
+    "VariantUpdatedEvent",
+    "VaultTokenCreatedEvent",
+    "VaultTokenDeletedEvent",
+    "VaultTokenUpdatedEvent",
+    "VirtualBankAccountAddedEvent",
+    "VirtualBankAccountDeletedEvent",
+    "VirtualBankAccountUpdatedEvent",
+    "VoucherCreateFailedEvent",
+    "VoucherCreatedEvent",
+    "VoucherExpiredEvent"
+  ],
+  "corrections": {
+    "servers": [
+      {
+        "url": "https://{site}.chargebee.com/api/v2",
+        "x-name": "origin",
+        "variables": {
+          "site": {
+            "default": ""
+          }
+        }
+      }
+    ],
+    "paths": {
+      "/subscriptions/{subscription-id}/update_for_items": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "meta_data": {
+                    "contentType": "application/json"
+                  }
+                },
+                "schema": {
+                  "properties": {
+                    "card": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    },
+                    "payment_method": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    },
+                    "payment_intent": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/subscriptions/{subscription-id}/remove_coupons": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "coupon_ids": {
+                    "style": "deepObject",
+                    "explode": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/subscriptions/{subscription-id}/resume": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "payment_intent": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/customers/{customer-id}/import_for_items": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "meta_data": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/subscriptions/{subscription-id}/reactivate": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "payment_intent": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/customers/{customer-id}/subscription_for_items": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "meta_data": {
+                    "contentType": "application/json"
+                  }
+                },
+                "schema": {
+                  "properties": {
+                    "payment_intent": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/customers/{customer-id}/update_payment_method": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "payment_method": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/customers": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "exemption_details": {
+                    "contentType": "application/json"
+                  },
+                  "meta_data": {
+                    "contentType": "application/json"
+                  }
+                },
+                "schema": {
+                  "properties": {
+                    "card": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    },
+                    "bank_account": {
+                      "properties": {
+                        "billing_address": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    },
+                    "payment_method": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    },
+                    "payment_intent": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/customers/{customer-id}": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "exemption_details": {
+                    "contentType": "application/json"
+                  },
+                  "meta_data": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/customers/{customer-id}/collect_payment": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "payment_method": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    },
+                    "card": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    },
+                    "payment_intent": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/tokens/create_using_temp_token": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "additional_information": {
+                    "contentType": "application/json"
+                  },
+                  "browser_details": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/tokens/create_for_card": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "browser_details": {
+                    "contentType": "application/json"
+                  }
+                },
+                "schema": {
+                  "properties": {
+                    "card": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/payment_sources/create_using_permanent_token": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "additional_information": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/payment_sources/create_card": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "card": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/payment_sources/create_using_payment_intent": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "payment_intent": {
+                      "properties": {
+                        "additional_info": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        },
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/payment_sources/create_voucher_payment_source": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "voucher_payment_source": {
+                      "properties": {
+                        "billing_address": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/payment_sources/create_using_temp_token": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "additional_information": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/payment_sources/{cust-payment-source-id}/update_card": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "gateway_meta_data": {
+                    "contentType": "application/json"
+                  }
+                },
+                "schema": {
+                  "properties": {
+                    "card": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/payment_sources/create_bank_account": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "bank_account": {
+                      "properties": {
+                        "billing_address": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/invoices/create_for_charge_items_and_charges": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "card": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    },
+                    "bank_account": {
+                      "properties": {
+                        "billing_address": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    },
+                    "payment_method": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    },
+                    "payment_intent": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/gifts/create_for_items": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "meta_data": {
+                    "contentType": "application/json"
+                  }
+                },
+                "schema": {
+                  "properties": {
+                    "payment_intent": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/hosted_pages/checkout_one_time_for_items": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "checkout_controls": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/hosted_pages/events": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "event_data": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/hosted_pages/checkout_new_for_items": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "checkout_controls": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/hosted_pages/checkout_existing_for_items": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "checkout_controls": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/estimates/create_subscription_for_items": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "customer": {
+                      "properties": {
+                        "exemption_details": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/estimates/gift_subscription_for_items": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "payment_intent": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/coupons/{coupon-id}/update_for_items": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "meta_data": {
+                    "contentType": "application/json"
+                  }
+                },
+                "schema": {
+                  "properties": {
+                    "item_constraints": {
+                      "properties": {
+                        "item_price_ids": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    },
+                    "item_constraint_criteria": {
+                      "properties": {
+                        "item_family_ids": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        },
+                        "currencies": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        },
+                        "item_price_periods": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/coupons/create_for_items": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "meta_data": {
+                    "contentType": "application/json"
+                  }
+                },
+                "schema": {
+                  "properties": {
+                    "item_constraints": {
+                      "properties": {
+                        "item_price_ids": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    },
+                    "item_constraint_criteria": {
+                      "properties": {
+                        "item_family_ids": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        },
+                        "currencies": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        },
+                        "item_price_periods": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/coupon_sets": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "meta_data": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/coupon_sets/{coupon-set-id}/update": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "meta_data": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/coupon_sets/{coupon-set-id}/add_coupon_codes": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "code": {
+                    "style": "deepObject",
+                    "explode": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/usages/pdf": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "group_by": {
+                      "properties": {
+                        "attributes": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/payment_intents/{payment-intent-id}": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "payment_method_options": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/payment_intents": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "payment_method_options": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/products/{product-id}": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/products/{product-id}/update_options": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "options": {
+                      "properties": {
+                        "values": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/products": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/products/{product-id}/variants": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/variants/{product-variant-id}": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/items": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/items/{item-id}": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/item_prices/{item-price-id}": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/item_prices": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/item_prices/{item-price-id}/differential_prices": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "parent_periods": {
+                      "properties": {
+                        "period": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/differential_prices/{differential-price-id}": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "parent_periods": {
+                      "properties": {
+                        "period": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/business_entities/transfers": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "active_resource_ids": {
+                    "style": "deepObject",
+                    "explode": true
+                  },
+                  "destination_business_entity_ids": {
+                    "style": "deepObject",
+                    "explode": true
+                  },
+                  "reason_codes": {
+                    "style": "deepObject",
+                    "explode": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/purchases": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "payment_intent": {
+                      "properties": {
+                        "additional_information": {
+                          "type": "string",
+                          "properties": null,
+                          "additionalProperties": null,
+                          "required": null
+                        }
+                      }
+                    },
+                    "subscription_info": {
+                      "properties": {
+                        "meta_data": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/purchases/estimate": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "customer": {
+                      "properties": {
+                        "exemption_details": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/preferences": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "preferences": {
+                      "properties": {
+                        "criteria": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/pricing_page_sessions/create_for_existing_subscription": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "custom": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/pricing_page_sessions/create_for_new_subscription": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "custom": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/usage_events": {
+        "post": {
+          "servers": [
+            {
+              "url": "https://{site}.ingest.chargebee.com/api/v2"
+            }
+          ],
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "properties": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/batch/usage_events": {
+        "post": {
+          "servers": [
+            {
+              "url": "https://{site}.ingest.chargebee.com/api/v2"
+            }
+          ],
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "events": {
+                      "properties": {
+                        "properties": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/metered_features/{metered-feature-id}/meter_configurations": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "properties": {
+                    "meter_configurations": {
+                      "properties": {
+                        "value": {
+                          "items": {
+                            "type": "string",
+                            "properties": null,
+                            "additionalProperties": null,
+                            "items": null,
+                            "required": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/usage_files/{usage-file-id}/processing_status": {
+        "get": {
+          "servers": [
+            {
+              "url": "https://{site}.file-ingest.chargebee.com/api/v2"
+            }
+          ]
+        }
+      },
+      "/usage_files/upload_url": {
+        "post": {
+          "servers": [
+            {
+              "url": "https://{site}.file-ingest.chargebee.com/api/v2"
+            }
+          ]
+        }
+      },
+      "/personalized_offers": {
+        "post": {
+          "servers": [
+            {
+              "url": "https://{site}.grow.chargebee.com/api/v2"
+            }
+          ],
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "custom": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/offer_fulfillments": {
+        "post": {
+          "servers": [
+            {
+              "url": "https://{site}.grow.chargebee.com/api/v2"
+            }
+          ]
+        }
+      },
+      "/offer_fulfillments/{offer-fulfillment-id}": {
+        "get": {
+          "servers": [
+            {
+              "url": "https://{site}.grow.chargebee.com/api/v2"
+            }
+          ]
+        },
+        "post": {
+          "servers": [
+            {
+              "url": "https://{site}.grow.chargebee.com/api/v2"
+            }
+          ]
+        }
+      },
+      "/offer_events": {
+        "post": {
+          "servers": [
+            {
+              "url": "https://{site}.grow.chargebee.com/api/v2"
+            }
+          ]
+        }
+      },
+      "/webhook_endpoints/{webhook-endpoint-id}": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "enabled_events": {
+                    "style": "deepObject",
+                    "explode": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/webhook_endpoints": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "enabled_events": {
+                    "style": "deepObject",
+                    "explode": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/business_rules/apply_rules": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "structured_expression": {
+                    "contentType": "application/json"
+                  },
+                  "context": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/business_rules/{business-rule-id}/draft": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "tags": {
+                    "contentType": "application/json"
+                  },
+                  "structured_expression": {
+                    "contentType": "application/json"
+                  },
+                  "actions_on_success": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/business_rules": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "tags": {
+                    "contentType": "application/json"
+                  },
+                  "structured_expression": {
+                    "contentType": "application/json"
+                  },
+                  "actions_on_success": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/business_rulesets/{business-ruleset-id}": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "rules": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/business_rulesets/{business-ruleset-id}/remove_rules": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "rules": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/business_rulesets": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "rules": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/business_rulesets/{business-ruleset-id}/add_rules": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "rules": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/ledger_operations/release_authorization": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/ledger_operations/capture": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/ledger_operations/allocate": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/ledger_operations/authorize": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/ledger_operations/capture_authorization": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/promotional_grants": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "encoding": {
+                  "metadata": {
+                    "contentType": "application/json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/subscriptions": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/subscriptions/{subscription-id}/discounts": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/subscriptions/{subscription-id}/contract_terms": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/customers/{customer-id}/contacts": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/customers/{customer-id}/hierarchy_detail": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/payment_sources/{cust-payment-source-id}/gateway_payment_method_tokens": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/payment_sources": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/virtual_bank_accounts": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/promotional_credits": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/customers/{customer-id}/email_logs": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/gateway_request_logs": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/gateway_webhook_logs": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/invoices": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/invoices/payment_reference_numbers": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/payment_schedules": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/credit_notes": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/unbilled_charges": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/orders": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/gifts": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/transactions": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/invoices/{invoice-id}/payments": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/disputes": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/hosted_pages": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/quotes": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/quotes/{quote-id}/quote_line_groups": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/quotes/{quote-id}/quote_entitlements": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/coupons": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/coupon_codes": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/usages": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/events": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/comments": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/site_migration_details": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/custom_field_configs": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/item_families": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/price_variants": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/item_prices/{item-price-id}/applicable_item_prices": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/item_prices/{item-price-id}/applicable_items": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/items/{item-id}/attached_items": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/differential_prices": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/price_ramps": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/features": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/credit_units": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/subscriptions/{subscription-id}/subscription_entitlements": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/customers/{customer-id}/customer_entitlements": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/features/{feature-id}/item_entitlements": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/items/{item-id}/item_entitlements": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/entitlements": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/subscriptions/{subscription-id}/entitlement_overrides": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/business_entities": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/customers/{customer-id}/payment_vouchers": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/invoices/{invoice-id}/payment_vouchers": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/organization_details": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/preferences/definitions": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/ramps": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/payment_schedule_schemes": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/pc2_migration_item_families": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/pc2_migration_items": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/pc2_migration_items/applicable_items": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/pc2_migration_item_prices": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/site_pc_meta_records": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/omnichannel_subscriptions/{omnichannel-subscription-id}/omnichannel_transactions": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/omnichannel_subscriptions": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/omnichannel_subscription_items/{omnichannel-subscription-item-id}/scheduled_changes": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/omnichannel_one_time_orders": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/retry_segments": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/invoice_retry_contexts": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/meters": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/einvoices": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/subscriptions/{subscription-id}/usage_summary": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/subscriptions/{subscription-id}/usage_charges": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/subscriptions/{subscription-id}/applicable_alerts": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/alerts": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/subscriptions/{subscription-id}/alert_statuses": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/alerts/{alert-id}/alert_statuses": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/collections_payment_promises": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/metered_features/{metered-feature-id}/credit_rate_versions": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/subscriptions/{subscription-id}/credit_rates": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/ledger_account_balances": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/ledger_operations": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/grant_blocks": {
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/ledger_entries": {
+        "get": {
+          "x-lists": true
+        }
+      }
+    }
+  },
+  "steps": {
+    "/subscriptions/{subscription-id}": "subscription",
+    "/customers/{customer-id}": "customer",
+    "/tokens/{cb-token-id}": "token",
+    "/payment_sources/{cust-payment-source-id}": "paymentSource",
+    "/vaulted_payment_methods/{vaulted-payment-method-id}": "vaultedPaymentMethod",
+    "/virtual_bank_accounts/{virtual-bank-account-id}": "virtualBankAccount",
+    "/cards/{customer-id}": "card",
+    "/promotional_credits/{account-credit-id}": "promotionalCredit",
+    "/gateway_request_logs/{gateway-request-log-log-id}": "gatewayRequestLog",
+    "/gateway_webhook_logs/{gateway-webhook-log-webhook-id}": "gatewayWebhookLog",
+    "/invoices/{invoice-id}": "invoice",
+    "/credit_notes/{credit-note-id}": "creditNote",
+    "/unbilled_charges/{unbilled-charge-id}": "unbilledCharge",
+    "/orders/{order-id}": "order",
+    "/gifts/{gift-id}": "gift",
+    "/transactions/{transaction-id}": "transaction",
+    "/disputes/{dispute-id}": "dispute",
+    "/hosted_pages/{hosted-page-id}": "hostedPage",
+    "/quotes/{quote-id}": "quote",
+    "/coupons/{coupon-id}": "coupon",
+    "/coupon_sets/{coupon-set-id}": "couponSet",
+    "/coupon_codes/{coupon-code-code}": "couponCode",
+    "/events/{event-id}": "event",
+    "/comments/{comment-id}": "comment",
+    "/portal_sessions/{portal-session-id}": "portalSession",
+    "/time_machines/{time-machine-name}": "timeMachine",
+    "/exports/{export-id}": "export",
+    "/payment_intents/{payment-intent-id}": "paymentIntent",
+    "/item_families/{item-family-id}": "itemFamily",
+    "/products/{product-id}": "product",
+    "/variants/{product-variant-id}": "variant",
+    "/items/{item-id}": "item",
+    "/price_variants/{price-variant-id}": "priceVariant",
+    "/item_prices/{item-price-id}": "itemPrice",
+    "/attached_items/{attached-item-id}": "attachedItem",
+    "/differential_prices/{differential-price-id}": "differentialPrice",
+    "/price_ramps/{price-ramp-id}": "priceRamp",
+    "/features/{feature-id}": "feature",
+    "/credit_units/{credit-unit-id}": "creditUnit",
+    "/in_app_subscriptions/{in-app-subscription-app-id}": "inAppSubscription",
+    "/non_subscriptions/{non-subscription-app-id}": "nonSubscription",
+    "/business_entities/{business-entity-id}": "businessEntity",
+    "/payment_vouchers/{payment-voucher-id}": "paymentVoucher",
+    "/organization_details/{organization-detail-id}": "organizationDetail",
+    "/currencies/{site-currency-id}": "currency",
+    "/ramps/{ramp-id}": "ramp",
+    "/payment_schedule_schemes/{payment-schedule-scheme-id}": "paymentScheduleScheme",
+    "/pc2_migrations/{pc2-migration-id}": "pc2Migration",
+    "/pc2_migration_item_families/{pc2-migration-item-family-id}": "pc2MigrationItemFamily",
+    "/pc2_migration_items/{pc2-migration-item-id}": "pc2MigrationItem",
+    "/pc2_migration_item_prices/{pc2-migration-item-price-id}": "pc2MigrationItemPrice",
+    "/omnichannel_subscriptions/{omnichannel-subscription-id}": "omnichannelSubscription",
+    "/omnichannel_subscription_items/{omnichannel-subscription-item-id}": "omnichannelSubscriptionItem",
+    "/recorded_purchases/{recorded-purchase-id}": "recordedPurchase",
+    "/omnichannel_one_time_orders/{omnichannel-one-time-order-id}": "omnichannelOneTimeOrder",
+    "/rules/{rule-id}": "rule",
+    "/retry_segments/{retry-segment-id}": "retrySegment",
+    "/metered_features/{metered-feature-id}": "meteredFeature",
+    "/usage_files/{usage-file-id}": "usageFile",
+    "/einvoices/{einvoice-id}": "einvoice",
+    "/offer_fulfillments/{offer-fulfillment-id}": "offerFulfillment",
+    "/webhook_endpoints/{webhook-endpoint-id}": "webhookEndpoint",
+    "/business_rules/{business-rule-id}": "businessRule",
+    "/business_rulesets/{business-ruleset-id}": "businessRuleset",
+    "/alerts/{alert-id}": "alert",
+    "/collections_payment_promises/{collections-payment-promise-id}": "collectionsPaymentPromise",
+    "/ledger_operations/{ledger-operation-id}": "ledgerOperation"
+  }
+}
