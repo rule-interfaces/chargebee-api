@@ -17,7 +17,7 @@ extension `Chargebee.API.Laws Tests` {
         #expect(try Chargebee.API.router.request(for: call).target.reference == "/api/v2/subscriptions/sub/remove_coupons")
         #expect(try Chargebee.API.Laws.reads(call))
         await #expect(throws: Chargebee.Failure.unreadable) {
-            _ = try await Chargebee.Path(api).subscription("sub").removeCoupons(.init(), .init(couponIds: ["a"]))
+            _ = try await Chargebee.Path(api).subscription("sub").removeCoupons(couponIds: ["a"])
         }
     }
 }

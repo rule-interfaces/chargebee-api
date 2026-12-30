@@ -28,8 +28,10 @@
             }
             let client = try Chargebee.client(at: Chargebee.origin(of: "acme-test"), key: "key", over: network)
             _ = try await Chargebee.Path(Chargebee.API(over: client)).usageEvents.create(
-                .init(),
-                .init(deduplicationId: "one", subscriptionId: "s", usageTimestamp: 1, properties: .init(.object([])))
+                deduplicationId: "one",
+                subscriptionId: "s",
+                usageTimestamp: 1,
+                properties: .init(.object([]))
             )
             let request = try #require(asked.withLock { $0.first })
 

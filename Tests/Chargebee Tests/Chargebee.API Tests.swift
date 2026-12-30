@@ -107,8 +107,10 @@ extension `Chargebee.API Tests` {
             #"{"usage_event":{"deduplication_id":"one","subscription_id":"sub-1","usage_timestamp":1738732394123,"properties":{"status":200}}}"#
         )
         let reply = try await chargebee.usageEvents.create(
-            .init(),
-            .init(deduplicationId: "one", subscriptionId: "sub-1", usageTimestamp: 1_738_732_394_123, properties: .init(try Self.json(#"{"status":200}"#)))
+            deduplicationId: "one",
+            subscriptionId: "sub-1",
+            usageTimestamp: 1_738_732_394_123,
+            properties: .init(try Self.json(#"{"status":200}"#))
         )
 
         #expect(reply.usageEvent.subscriptionId == "sub-1")
@@ -135,8 +137,10 @@ extension `Chargebee.API Tests` {
 
         await #expect(throws: Chargebee.Failure.refused(.badRequest, code: code, kind: kind, parameter: parameter, reason: reason)) {
             _ = try await chargebee.usageEvents.create(
-                .init(),
-                .init(deduplicationId: "one", subscriptionId: "sub-1", usageTimestamp: 1, properties: .init(.null))
+                deduplicationId: "one",
+                subscriptionId: "sub-1",
+                usageTimestamp: 1,
+                properties: .init(.null)
             )
         }
     }

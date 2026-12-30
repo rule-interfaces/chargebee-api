@@ -302,7 +302,7 @@ let package = Package(
             ]
         ),
         .target(
-            name: "Chargebee",
+            name: "Chargebee Calls 1",
             dependencies: [
                 .target(name: "Chargebee Contracts 1"),
                 .target(name: "Chargebee Contracts 2"),
@@ -317,11 +317,52 @@ let package = Package(
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Email", package: "email"),
                 .product(name: "HTTP", package: "http"),
+                .product(name: "HTTP Router Interface", package: "http-router"),
+                .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
+                .product(name: "Interface", package: "interface"),
+                .product(name: "JSON", package: "json"),
+            ]
+        ),
+        .target(
+            name: "Chargebee Calls 2",
+            dependencies: [
+                .target(name: "Chargebee Calls 1"),
+                .target(name: "Chargebee Contracts 1"),
+                .target(name: "Chargebee Contracts 2"),
+                .target(name: "Chargebee Contracts 3"),
+                .target(name: "Chargebee Contracts 7"),
+                .target(name: "Chargebee Contracts 8"),
+                .product(name: "Coder", package: "coder"),
+                .product(name: "Email", package: "email"),
+                .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
+                .product(name: "JSON", package: "json"),
+            ]
+        ),
+        .target(
+            name: "Chargebee",
+            dependencies: [
+                .target(name: "Chargebee Calls 1"),
+                .target(name: "Chargebee Calls 2"),
+                .target(name: "Chargebee Contracts 1"),
+                .target(name: "Chargebee Contracts 2"),
+                .target(name: "Chargebee Contracts 3"),
+                .target(name: "Chargebee Contracts 4"),
+                .target(name: "Chargebee Contracts 5"),
+                .target(name: "Chargebee Contracts 6"),
+                .target(name: "Chargebee Contracts 7"),
+                .target(name: "Chargebee Contracts 8"),
+                .target(name: "Chargebee Types"),
+                .target(name: "Chargebee Types 1"),
+                .product(name: "Coder", package: "coder"),
+                .product(name: "Decimal", package: "decimal"),
+                .product(name: "Email", package: "email"),
+                .product(name: "HTTP", package: "http"),
                 .product(name: "HTTP Router", package: "http-router"),
                 .product(name: "HTTP Router Interface", package: "http-router"),
                 .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "IETF RFC 9110", package: "ietf-rfc-9110"),
                 .product(name: "Interface", package: "interface"),
+                .product(name: "JSON", package: "json"),
             ]
         ),
         .target(

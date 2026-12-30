@@ -2,6 +2,7 @@
     import Benchmark
     import Byte
     import Chargebee_Types_1
+    import Form
     import JSON
     import Testing
 
@@ -9,6 +10,12 @@
         @Test
         func `Routes 1`() {
             Self.record("Chargebee.Encoded.Fields.shape", expected: 1) { Benchmark.consume(Chargebee.Encoded<Swift.Int64>.fields.shape) }
+            do {
+                var node = Form.Node.empty
+                Self.record("Chargebee.Encoded.Fields.serialize(_:into:)", expected: 1) {
+                    do { Benchmark.consume(try Chargebee.Encoded<Swift.Int64>.fields.serialize(Chargebee.Encoded(1), into: &node)) } catch {}
+                }
+            }
             Self.record("Chargebee.Indirect.init(_:)", expected: 1) { Benchmark.consume(Chargebee.Indirect<Swift.Int64>(1)) }
             do {
                 let bytes = [Byte](utf8: "1")
