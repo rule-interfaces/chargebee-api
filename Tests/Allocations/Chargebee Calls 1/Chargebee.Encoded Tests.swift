@@ -21,15 +21,17 @@
             Self.record(
                 "Chargebee.Path.HostedPages.Events.create(eventData:occurredAt:chargebeeRequestOriginDevice:chargebeeRequestOriginUser:chargebeeRequestOriginUserEncoded:chargebeeRequestOriginIp:chargebeeEventActions:chargebeeEventEmail:chargebeeEventWebhook:chargebeeBusinessEntityId:)",
                 within: {
-                    Benchmark.consume(
-                        try? await api.hostedPages.events.create(
-                            ChargebeeContracts4.HostedPages.Events.Request.CreateHeaders(),
-                            ChargebeeContracts4.HostedPages.Events.Request.Create(eventData: json)
+                    do {
+                        Benchmark.consume(
+                            try await api.hostedPages.events.create(
+                                ChargebeeContracts4.HostedPages.Events.Request.CreateHeaders(),
+                                ChargebeeContracts4.HostedPages.Events.Request.Create(eventData: json)
+                            )
                         )
-                    )
+                    } catch {}
                 }
             ) {
-                Benchmark.consume(try? await path.create(eventData: json))
+                do { Benchmark.consume(try await path.create(eventData: json)) } catch {}
             }
         }
     }

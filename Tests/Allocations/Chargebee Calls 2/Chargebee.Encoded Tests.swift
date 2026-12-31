@@ -23,15 +23,17 @@
             Self.record(
                 "Chargebee.Path.UsageEvents.create(deduplicationId:subscriptionId:usageTimestamp:properties:chargebeeRequestOriginDevice:chargebeeRequestOriginUser:chargebeeRequestOriginUserEncoded:chargebeeRequestOriginIp:chargebeeEventActions:chargebeeEventEmail:chargebeeEventWebhook:chargebeeBusinessEntityId:)",
                 within: {
-                    Benchmark.consume(
-                        try? await api.usageEvents.create(
-                            ChargebeeContracts7.UsageEvents.Request.CreateHeaders(),
-                            ChargebeeContracts7.UsageEvents.Request.Create(deduplicationId: "a", subscriptionId: "a", usageTimestamp: 1, properties: json)
+                    do {
+                        Benchmark.consume(
+                            try await api.usageEvents.create(
+                                ChargebeeContracts7.UsageEvents.Request.CreateHeaders(),
+                                ChargebeeContracts7.UsageEvents.Request.Create(deduplicationId: "a", subscriptionId: "a", usageTimestamp: 1, properties: json)
+                            )
                         )
-                    )
+                    } catch {}
                 }
             ) {
-                Benchmark.consume(try? await path.create(deduplicationId: "a", subscriptionId: "a", usageTimestamp: 1, properties: json))
+                do { Benchmark.consume(try await path.create(deduplicationId: "a", subscriptionId: "a", usageTimestamp: 1, properties: json)) } catch {}
             }
         }
 
@@ -45,15 +47,17 @@
             Self.record(
                 "Chargebee.Path.BusinessRules.create(name:structuredExpression:id:description:tags:actionsOnSuccess:chargebeeRequestOriginDevice:chargebeeRequestOriginUser:chargebeeRequestOriginUserEncoded:chargebeeRequestOriginIp:chargebeeEventActions:chargebeeEventEmail:chargebeeEventWebhook:chargebeeBusinessEntityId:)",
                 within: {
-                    Benchmark.consume(
-                        try? await api.businessRules.create(
-                            ChargebeeContracts8.BusinessRules.Request.CreateHeaders(),
-                            ChargebeeContracts8.BusinessRules.Request.Create(name: "a", structuredExpression: json)
+                    do {
+                        Benchmark.consume(
+                            try await api.businessRules.create(
+                                ChargebeeContracts8.BusinessRules.Request.CreateHeaders(),
+                                ChargebeeContracts8.BusinessRules.Request.Create(name: "a", structuredExpression: json)
+                            )
                         )
-                    )
+                    } catch {}
                 }
             ) {
-                Benchmark.consume(try? await path.create(name: "a", structuredExpression: json))
+                do { Benchmark.consume(try await path.create(name: "a", structuredExpression: json)) } catch {}
             }
         }
     }

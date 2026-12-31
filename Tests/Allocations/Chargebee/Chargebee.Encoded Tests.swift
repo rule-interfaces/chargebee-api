@@ -23,16 +23,18 @@
             Self.record(
                 "Chargebee.Path.BusinessRule.Draft.update(name:structuredExpression:description:tags:actionsOnSuccess:additional:chargebeeRequestOriginDevice:chargebeeRequestOriginUser:chargebeeRequestOriginUserEncoded:chargebeeRequestOriginIp:chargebeeEventActions:chargebeeEventEmail:chargebeeEventWebhook:chargebeeBusinessEntityId:)",
                 within: {
-                    Benchmark.consume(
-                        try? await api.businessRules.draft.update(
-                            businessRuleId: "a",
-                            ChargebeeContracts8.BusinessRules.Draft.Request.UpdateHeaders(),
-                            ChargebeeContracts8.BusinessRules.Draft.Request.Update(name: "a", structuredExpression: json)
+                    do {
+                        Benchmark.consume(
+                            try await api.businessRules.draft.update(
+                                businessRuleId: "a",
+                                ChargebeeContracts8.BusinessRules.Draft.Request.UpdateHeaders(),
+                                ChargebeeContracts8.BusinessRules.Draft.Request.Update(name: "a", structuredExpression: json)
+                            )
                         )
-                    )
+                    } catch {}
                 }
             ) {
-                Benchmark.consume(try? await path.update(name: "a", structuredExpression: json))
+                do { Benchmark.consume(try await path.update(name: "a", structuredExpression: json)) } catch {}
             }
         }
     }
