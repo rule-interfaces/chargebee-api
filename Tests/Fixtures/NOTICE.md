@@ -1,11 +1,11 @@
 # Notice
 
-`openapi.json` in this folder is Chargebee's description of its API, version 2 with product catalog 2.0, copied from
-https://github.com/chargebee/openapi at commit `c839114bd09dcbe907c62e914059a2015442ad9b` (committed 15 December 2026),
-where it is `spec/chargebee_api_v2_pc_v2_spec.json`. It was copied on 28 December 2026; it was then still the newest
-version there. It is licensed under the MIT License, the text of which is in `LICENSE`, unchanged from that commit.
-
-The file was not changed: it is byte-identical to the one at that commit.
+`openapi.json` in this folder is Chargebee's description of its API, version 2 with product catalog 2.0, copied
+unchanged from https://github.com/chargebee/openapi, where it is `spec/chargebee_api_v2_pc_v2_spec.json` on `main`.
+The weekly update (`.github/workflows/update.yml`) copies it
+again, from the address in `source.json`, so the history of the file says when its copy was made.
+It is licensed under the MIT License, the text of which is in `LICENSE`, unchanged from there; the update stops when
+that text changes.
 
 ## Corrections
 
