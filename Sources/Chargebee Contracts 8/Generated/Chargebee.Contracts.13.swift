@@ -48,7 +48,7 @@ extension ChargebeeContracts8.PersonalizedOffers {
 }
 
 extension ChargebeeContracts8.PersonalizedOffers.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?

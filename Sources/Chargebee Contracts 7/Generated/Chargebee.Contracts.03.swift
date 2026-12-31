@@ -49,7 +49,7 @@ extension ChargebeeContracts7.NonSubscriptions {
 }
 
 extension ChargebeeContracts7.NonSubscriptions.Request {
-    public struct OneTimePurchaseHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct OneTimePurchaseHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?

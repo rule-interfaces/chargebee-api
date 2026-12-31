@@ -61,7 +61,7 @@ extension ChargebeeContracts5.Exports {
 }
 
 extension ChargebeeContracts5.Exports.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?

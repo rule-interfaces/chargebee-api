@@ -62,7 +62,7 @@ extension ChargebeeContracts2.Customers.Contacts.Request {
 }
 
 extension ChargebeeContracts2.Customers.Contacts.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?

@@ -100,7 +100,7 @@ extension ChargebeeContracts7.InAppSubscriptions {
 }
 
 extension ChargebeeContracts7.InAppSubscriptions.Request {
-    public struct RetrieveHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RetrieveHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -144,7 +144,7 @@ extension ChargebeeContracts7.InAppSubscriptions.Request {
 }
 
 extension ChargebeeContracts7.InAppSubscriptions.Request {
-    public struct ImportReceiptHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ImportReceiptHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -196,7 +196,7 @@ extension ChargebeeContracts7.InAppSubscriptions.Request {
 }
 
 extension ChargebeeContracts7.InAppSubscriptions.Request {
-    public struct ImportSubscriptionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ImportSubscriptionHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -245,7 +245,7 @@ extension ChargebeeContracts7.InAppSubscriptions.Request {
 }
 
 extension ChargebeeContracts7.InAppSubscriptions.Request {
-    public struct ProcessPurchaseCommandHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ProcessPurchaseCommandHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?

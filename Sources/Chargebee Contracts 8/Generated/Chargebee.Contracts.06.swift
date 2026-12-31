@@ -47,7 +47,7 @@ extension ChargebeeContracts8.MeteredFeatures.CreditRate {
 }
 
 extension ChargebeeContracts8.MeteredFeatures.CreditRate.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?

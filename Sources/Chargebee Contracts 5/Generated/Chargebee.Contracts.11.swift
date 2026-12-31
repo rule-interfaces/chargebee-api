@@ -86,7 +86,7 @@ extension ChargebeeContracts5.PortalSessions {
 }
 
 extension ChargebeeContracts5.PortalSessions.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -134,7 +134,7 @@ extension ChargebeeContracts5.PortalSessions.Request {
 }
 
 extension ChargebeeContracts5.PortalSessions.Request {
-    public struct ActivateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ActivateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -178,7 +178,7 @@ extension ChargebeeContracts5.PortalSessions.Request {
 }
 
 extension ChargebeeContracts5.PortalSessions.Request {
-    public struct LogoutHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct LogoutHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -211,7 +211,7 @@ extension ChargebeeContracts5.PortalSessions.Request {
 }
 
 extension ChargebeeContracts5.PortalSessions.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?

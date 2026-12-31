@@ -142,7 +142,7 @@ extension ChargebeeContracts8.BusinessRules {
 }
 
 extension ChargebeeContracts8.BusinessRules.Request {
-    public struct DeleteDraftHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteDraftHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -175,7 +175,7 @@ extension ChargebeeContracts8.BusinessRules.Request {
 }
 
 extension ChargebeeContracts8.BusinessRules.Request {
-    public struct ReleaseHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ReleaseHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -208,7 +208,7 @@ extension ChargebeeContracts8.BusinessRules.Request {
 }
 
 extension ChargebeeContracts8.BusinessRules.Request {
-    public struct ActivateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ActivateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -241,7 +241,7 @@ extension ChargebeeContracts8.BusinessRules.Request {
 }
 
 extension ChargebeeContracts8.BusinessRules.Request {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -274,7 +274,7 @@ extension ChargebeeContracts8.BusinessRules.Request {
 }
 
 extension ChargebeeContracts8.BusinessRules.Request {
-    public struct DeactivateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeactivateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -307,7 +307,7 @@ extension ChargebeeContracts8.BusinessRules.Request {
 }
 
 extension ChargebeeContracts8.BusinessRules.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -353,7 +353,7 @@ extension ChargebeeContracts8.BusinessRules.Request {
 }
 
 extension ChargebeeContracts8.BusinessRules.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -377,7 +377,7 @@ extension ChargebeeContracts8.BusinessRules.Request {
 }
 
 extension ChargebeeContracts8.BusinessRules.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?

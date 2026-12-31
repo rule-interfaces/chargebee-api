@@ -481,7 +481,7 @@ extension ChargebeeContracts2.Customers {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct ImportForItemsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ImportForItemsHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -628,7 +628,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct SubscriptionForItemsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SubscriptionForItemsHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -787,7 +787,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct RelationshipsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RelationshipsHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -848,7 +848,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct DeleteRelationshipHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteRelationshipHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -881,7 +881,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct DeleteContactHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteContactHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -925,7 +925,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct AssignPaymentRoleHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AssignPaymentRoleHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -971,7 +971,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct UpdatePaymentMethodHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdatePaymentMethodHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1083,7 +1083,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1107,7 +1107,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1278,7 +1278,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct ClearPersonalDataHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ClearPersonalDataHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1311,7 +1311,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct RecordExcessPaymentHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RecordExcessPaymentHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1357,7 +1357,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct SendPaymentRequestHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SendPaymentRequestHeaders: Hashable, HTTP.Header.Record {
         public var prefer: String
         public var chargebeeRequestId: String
         public var chargebeeAsyncCallbackUrl: Coder::Coder.Text<IETF.RFC.`3986`.URI>
@@ -1399,7 +1399,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct UpdateHierarchySettingsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHierarchySettingsHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1451,7 +1451,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct UpdateBillingInfoHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateBillingInfoHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1527,7 +1527,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1571,7 +1571,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1595,7 +1595,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1714,7 +1714,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct ChangeBillingDateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ChangeBillingDateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1772,7 +1772,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct AddContactHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddContactHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1816,7 +1816,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct CollectPaymentHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CollectPaymentHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1889,7 +1889,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct UpdateContactHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateContactHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1933,7 +1933,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct CopyCardHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CopyCardHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -1977,7 +1977,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct SwitchGatewayHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SwitchGatewayHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -2021,7 +2021,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct DeleteCardHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteCardHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -2054,7 +2054,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct CreditCardHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreditCardHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -2145,7 +2145,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct CreateSubscriptionForItemsEstimateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateSubscriptionForItemsEstimateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -2237,7 +2237,7 @@ extension ChargebeeContracts2.Customers.Request {
 }
 
 extension ChargebeeContracts2.Customers.Request {
-    public struct CreateSubscriptionQuoteForItemsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateSubscriptionQuoteForItemsHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?

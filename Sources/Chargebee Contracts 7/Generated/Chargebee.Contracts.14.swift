@@ -107,7 +107,7 @@ extension ChargebeeContracts7.Currencies {
 }
 
 extension ChargebeeContracts7.Currencies.Request {
-    public struct AddScheduleHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddScheduleHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -153,7 +153,7 @@ extension ChargebeeContracts7.Currencies.Request {
 }
 
 extension ChargebeeContracts7.Currencies.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -201,7 +201,7 @@ extension ChargebeeContracts7.Currencies.Request {
 }
 
 extension ChargebeeContracts7.Currencies.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -225,7 +225,7 @@ extension ChargebeeContracts7.Currencies.Request {
 }
 
 extension ChargebeeContracts7.Currencies.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -271,7 +271,7 @@ extension ChargebeeContracts7.Currencies.Request {
 }
 
 extension ChargebeeContracts7.Currencies.Request {
-    public struct RemoveScheduleHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RemoveScheduleHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?

@@ -252,7 +252,7 @@ extension ChargebeeContracts4.Orders.Request {
 }
 
 extension ChargebeeContracts4.Orders.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -276,7 +276,7 @@ extension ChargebeeContracts4.Orders.Request {
 }
 
 extension ChargebeeContracts4.Orders.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -346,7 +346,7 @@ extension ChargebeeContracts4.Orders.Request {
 }
 
 extension ChargebeeContracts4.Orders.Request {
-    public struct AssignOrderNumberHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AssignOrderNumberHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -379,7 +379,7 @@ extension ChargebeeContracts4.Orders.Request {
 }
 
 extension ChargebeeContracts4.Orders.Request {
-    public struct ResendHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ResendHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -427,7 +427,7 @@ extension ChargebeeContracts4.Orders.Request {
 }
 
 extension ChargebeeContracts4.Orders.Request {
-    public struct ReopenHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ReopenHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -471,7 +471,7 @@ extension ChargebeeContracts4.Orders.Request {
 }
 
 extension ChargebeeContracts4.Orders.Request {
-    public struct CancelHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CancelHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -529,7 +529,7 @@ extension ChargebeeContracts4.Orders.Request {
 }
 
 extension ChargebeeContracts4.Orders.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -553,7 +553,7 @@ extension ChargebeeContracts4.Orders.Request {
 }
 
 extension ChargebeeContracts4.Orders.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -644,7 +644,7 @@ extension ChargebeeContracts4.Orders.Request {
 }
 
 extension ChargebeeContracts4.Orders.Request {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
@@ -677,7 +677,7 @@ extension ChargebeeContracts4.Orders.Request {
 }
 
 extension ChargebeeContracts4.Orders.Request {
-    public struct CreateRefundableCreditNoteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateRefundableCreditNoteHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?

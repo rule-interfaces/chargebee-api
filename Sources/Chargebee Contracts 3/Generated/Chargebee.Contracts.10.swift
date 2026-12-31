@@ -68,7 +68,7 @@ extension ChargebeeContracts3.Invoices.PaymentReferenceNumbers.Request {
 }
 
 extension ChargebeeContracts3.Invoices.PaymentReferenceNumbers.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var chargebeeRequestOriginDevice: String?
         public var chargebeeRequestOriginUser: Coder::Coder.Text<Email::Email.Address>?
         public var chargebeeRequestOriginUserEncoded: Coder::Coder.Text<Email::Email.Address>?
