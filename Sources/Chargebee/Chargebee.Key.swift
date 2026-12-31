@@ -1,7 +1,7 @@
 public import Chargebee_Types_1
 
 extension Chargebee {
-    @frozen public struct Key: RawRepresentable, Hashable, Sendable {
+    @frozen public struct Key: RawRepresentable, Hashable {
         public let rawValue: Swift.String
 
         public init(rawValue: Swift.String) {
