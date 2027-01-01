@@ -31,10 +31,11 @@
                             )
                         )
                     } catch {}
+                },
+                {
+                    do { Benchmark.consume(try await path.create(deduplicationId: "a", subscriptionId: "a", usageTimestamp: 1, properties: json)) } catch {}
                 }
-            ) {
-                do { Benchmark.consume(try await path.create(deduplicationId: "a", subscriptionId: "a", usageTimestamp: 1, properties: json)) } catch {}
-            }
+            )
         }
 
         @Test
@@ -55,10 +56,11 @@
                             )
                         )
                     } catch {}
+                },
+                {
+                    do { Benchmark.consume(try await path.create(name: "a", structuredExpression: json)) } catch {}
                 }
-            ) {
-                do { Benchmark.consume(try await path.create(name: "a", structuredExpression: json)) } catch {}
-            }
+            )
         }
     }
 #endif

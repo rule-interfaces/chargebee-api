@@ -32,10 +32,11 @@
                             )
                         )
                     } catch {}
+                },
+                {
+                    do { Benchmark.consume(try await path.update(name: "a", structuredExpression: json)) } catch {}
                 }
-            ) {
-                do { Benchmark.consume(try await path.update(name: "a", structuredExpression: json)) } catch {}
-            }
+            )
         }
     }
 #endif

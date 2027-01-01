@@ -29,10 +29,11 @@
                             )
                         )
                     } catch {}
+                },
+                {
+                    do { Benchmark.consume(try await path.create(eventData: json)) } catch {}
                 }
-            ) {
-                do { Benchmark.consume(try await path.create(eventData: json)) } catch {}
-            }
+            )
         }
     }
 #endif
