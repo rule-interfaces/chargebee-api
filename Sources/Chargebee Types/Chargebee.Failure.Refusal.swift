@@ -40,16 +40,15 @@ extension Chargebee.Failure.Refusal: Coding {
             buffer.content = nil
             return
         }
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try Chargebee.Failure.Explanation.coder.serialize(
-                Chargebee.Failure.Explanation(apiErrorCode: code, type: kind, param: parameter, message: reason),
-                into: &text
+            text = try Chargebee.Failure.Explanation.coder.serialize(
+                Chargebee.Failure.Explanation(apiErrorCode: code, type: kind, param: parameter, message: reason)
             )
         } catch {
             throw .unprintable
         }
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
     }
 }
 
