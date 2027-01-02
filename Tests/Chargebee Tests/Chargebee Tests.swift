@@ -23,7 +23,7 @@
                 return HTTP.Router.Response(
                     status: .ok,
                     headers: [],
-                    content: #"{"usage_event":{"deduplication_id":"one","subscription_id":"s","usage_timestamp":1,"properties":{}}}"#.utf8.map(Byte.init(bitPattern:))
+                    content: [Byte](utf8: #"{"usage_event":{"deduplication_id":"one","subscription_id":"s","usage_timestamp":1,"properties":{}}}"#)
                 )
             }
             let client = try Chargebee.client(at: Chargebee.origin(of: "acme-test"), key: "key", over: network)
@@ -39,7 +39,7 @@
             #expect(request.target.reference == "https://acme-test.ingest.chargebee.com/api/v2/usage_events")
             #expect(request.headers[.authorization].map(\.text) == ["Basic a2V5Og=="])
             #expect(request.headers[.contentType].map(\.text) == ["application/x-www-form-urlencoded"])
-            #expect(Swift::String(decoding: (request.content ?? []).map(\.bitPattern), as: UTF8.self) == "deduplication_id=one&subscription_id=s&usage_timestamp=1&properties=%7B%7D")
+            #expect(Swift::String(decoding: request.content ?? [], as: UTF8.self) == "deduplication_id=one&subscription_id=s&usage_timestamp=1&properties=%7B%7D")
         }
     }
 #endif

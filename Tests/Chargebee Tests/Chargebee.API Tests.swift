@@ -12,18 +12,18 @@ import Testing
 
 extension `Chargebee.API Tests` {
     static func text(_ content: [Byte]?) -> Swift.String {
-        Swift::String(decoding: (content ?? []).map(\.bitPattern), as: UTF8.self)
+        Swift::String(decoding: content ?? [], as: UTF8.self)
     }
 
     static func json(_ text: Swift.String) throws -> JSON {
-        let bytes = text.utf8.map(Byte.init(bitPattern:))
+        let bytes = [Byte](utf8: text)
         return try JSON.coder.parse(bytes.span)
     }
 
     static func answering(_ status: IETF.RFC.`9110`.Status, _ body: Swift.String) -> Chargebee.Path {
         Chargebee.Path(
             Chargebee.API(sending: { _ in
-                HTTP.Router.Response(status: status, headers: [], content: body.utf8.map(Byte.init(bitPattern:)))
+                HTTP.Router.Response(status: status, headers: [], content: [Byte](utf8: body))
             })
         )
     }
